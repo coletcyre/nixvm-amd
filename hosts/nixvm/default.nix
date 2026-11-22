@@ -7,6 +7,7 @@
     ../../modules/gaming/default.nix
     ../../modules/hardware/default.nix
     ../../modules/desktop/default.nix
+    ../../modules/llms/ollama.nix
   ];
 
   # steam.enable = true;
