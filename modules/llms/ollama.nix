@@ -2,12 +2,11 @@
 
 {
   environment.systemPackages = with pkgs; [
-    ollama
+    ollama-rocm
   ];
 
   services.ollama = {
     enable = true;
-    acceleration = "rocm";
     loadModels = [ "ornith-1.5:9b" ];
   };
 }
