@@ -29,7 +29,8 @@
   ];
 
   services.flatpak.enable = true;
-  xdg.portal.extraPortals = [ pkgs.xdg-dekstop-portal-gtk ];
+  xdg.portal.enable = true;
+  xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
 
   services.xserver = {
     enable = true;
