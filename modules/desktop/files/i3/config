@@ -1,0 +1,124 @@
+# /etc/nixos/i3.conf
+
+# Set mod key to the Super key
+set $mod Mod4
+
+# Font for window titles. Will also be used by the bar.
+font pango:monospace 12 
+
+# Remove Window Bars
+default_border pixel 0
+default_floating_border pixel 0
+for_window [class="^.*"] border pixel 0
+
+# Set wallpaper
+exec_always --no-startup-id 'killall xwallpaper; xwallpaper --daemon &'
+
+# 3060ti
+# set $left_screen DP-2
+# set $right_screen HDMI-1
+
+# A400
+set $left_screen DP-2
+set $right_screen DP-0
+
+bindsym Mod4+button3 resize
+
+# Use kitty as the default terminal
+bindsym $mod+Return exec kitty
+
+# Kill focused window
+bindsym $mod+c kill
+
+# Start a program launcher
+# You already have wofi, you can use it instead of dmenu:
+# bindsym $mod+d exec wofi --show drun
+# bindsym $mod+d exec --no-startup-id rofi_run
+bindsym $mod+d exec --no-startup-id rofi -show drun
+
+bindsym Insert exec --no-startup-id flameshot gui
+
+# Move Focused Window
+bindsym $mod+Shift+H move left
+bindsym $mod+Shift+J move down
+bindsym $mod+Shift+K move up
+bindsym $mod+Shift+L move right
+
+# bindsym $mod+Shift+H resize shrink width 10 px or 10 ppt
+# bindsym $mod+Shift+J  resize grow height 10 px or 10 ppt
+# bindsym $mod+Shift+K    resize shrink height 10 px or 10 ppt
+# bindsym $mod+Shift+L resize grow width 10 px or 10 ppt
+
+# Change Focused Window
+bindsym $mod+H focus left
+bindsym $mod+J focus down
+bindsym $mod+K focus up
+bindsym $mod+L focus right
+
+# Split in horizontal orientation
+bindsym $mod+Up split h
+
+# Split in vertical orientation
+bindsym $mod+Down split v
+
+# Enter fullscreen mode for the focused container
+bindsym $mod+f fullscreen toggle
+
+# Change container layout (stacked, tabbed, toggle split)
+bindsym $mod+s layout stacking
+bindsym $mod+w layout tabbed
+bindsym $mod+e layout toggle split
+
+# Toggle tiling / floating
+bindsym $mod+Shift+space floating toggle
+
+# --- Workspaces ---
+set $ws1 "1"
+set $ws2 "2"
+set $ws3 "3"
+set $ws4 "4"
+set $ws5 "5"
+
+# Switch to workspace
+bindsym $mod+1 workspace number $ws1
+bindsym $mod+2 workspace number $ws2
+bindsym $mod+3 workspace number $ws3
+bindsym $mod+4 workspace number $ws4
+bindsym $mod+5 workspace number $ws5
+
+# Move focused container to workspace
+bindsym $mod+Shift+1 move container to workspace number $ws1
+bindsym $mod+Shift+2 move container to workspace number $ws2
+bindsym $mod+Shift+3 move container to workspace number $ws3
+bindsym $mod+Shift+4 move container to workspace number $ws4
+bindsym $mod+Shift+5 move container to workspace number $ws5
+
+# Reload the configuration file
+bindsym $mod+Shift+r reload
+
+# Restart i3 inplace
+bindsym $mod+Shift+c restart
+
+# Exit i3
+bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'You pressed the exit shortcut. Do you really want to exit i3? This will end your X session.' -B 'Yes, exit i3' 'i3-msg exit'"
+
+# --- Gaps and Status Bar ---
+gaps inner 10
+gaps outer 5
+
+exec --no-startup-id /etc/nixos/dotfiles/fastfetch/change-sys-message.sh
+exec --no-startup-id kitty --hold sh -c "clear && fastfetch"
+exec --no-startup-id kitty --hold sh -c "zellij --layout nyan-vibe"
+
+exec_always --no-startup-id xrandr \
+  --output DP-2 --primary --mode 3840x1080 --pos 0x0 \
+  --output DP-0 --mode 1920x1080 --pos 3840x0 --rotate left && \
+  ~/.bg && \
+ workspace 5 output DP-0
+
+# exec_always --no-startup-id ~/.config/polybar/launch.sh
+
+# exec_always --no-startup-id "killall -q polybar; sleep 2; MONITOR=DP-1-2 polybar primary & MONITOR=HDMI-1 polybar secondary &"
+exec_always --no-startup-id "killall -q polybar; sleep 2; MONITOR=DP-2 polybar primary & MONITOR=DP-0 polybar secondary &"
+# exec_always --no-startup-id "killall -q polybar; sleep 2; MONITOR=DP-0 polybar primary & MONITOR=HDMI-0 polybar secondary &"
+
