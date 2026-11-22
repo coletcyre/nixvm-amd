@@ -7,6 +7,7 @@
 
   services.ollama = {
     enable = true;
+    acceleration = true;
     loadModels = [ "ornith-1.5:9b" ];
   };
 }
