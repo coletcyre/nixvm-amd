@@ -17,6 +17,7 @@
     usbutils
     v4l-utils
     xorg.xset 
+    flatpak
     # (pkgs.sddm-astronaut.override {
     #   themeConfig = {
     #     # Background = "${../../wallpapers/gyre-kneeling-virtuvian-wide.jpg}";
