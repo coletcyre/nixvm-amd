@@ -107,6 +107,8 @@
     allowedTCPPorts = [ 22 47984 47989 47990 48010 9100 9090 ];
     allowedUDPPorts = [ 
       config.services.tailscale.port 
+    ];
+    allowedUDPPortRanges = [
       { from = 47998; to = 48000; }
       { from = 8000; to = 8010; }
     ];
