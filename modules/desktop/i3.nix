@@ -12,6 +12,8 @@
 
   environment.systemPackages = with pkgs; [
     picom
+    discord
+    mullvad-browser
   ];
 
   services.picom = {

@@ -106,7 +106,7 @@ bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'You pressed the exit shortcu
 gaps inner 10
 gaps outer 5
 
-exec --no-startup-id xwallpaper --output DisplayPort-0 --zoom ~/Pictures/wallpaper.jpg
+exec --no-startup-id xrandr --output DisplayPort-0 --mode 3840x1080 --rate 143.85 && xwallpaper --output DisplayPort-0 --zoom ~/Pictures/wallpaper.jpg
 # exec --no-startup-id /etc/nixos/dotfiles/fastfetch/change-sys-message.sh
 # exec --no-startup-id kitty --hold sh -c "clear && fastfetch"
 # exec --no-startup-id kitty --hold sh -c "zellij --layout nyan-vibe"
