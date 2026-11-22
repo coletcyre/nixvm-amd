@@ -6,6 +6,7 @@
     ../../hardware-configuration.nix 
     ../../modules/gaming/default.nix
     ../../modules/hardware/default.nix
+    ../../modules/desktop/default.nix
   ];
 
   # steam.enable = true;
