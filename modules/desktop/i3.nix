@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./files/i3.conf
+    ./files/i3/config
   ];
 }
 
