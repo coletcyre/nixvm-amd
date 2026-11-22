@@ -10,5 +10,25 @@
 
   ];
 
+  environment.systemPackages = with pkgs; [
+    picom
+  ];
+
+  services.picom = {
+    enable = true;
+    backend = "glx";
+    vSync = true; 
+    fade = false;
+    shadow = false;
+    inactiveOpacity = 1.0;
+    activeOpacity = 1.0;
+    settings = {
+      corner-radius = 1;
+      blur = {
+        method = "dual_kawase";
+	strength = 1;
+      };
+    };
+  };
 }
 
