@@ -18,6 +18,7 @@
     v4l-utils
     xorg.xset 
     flatpak
+    thunar
     # (pkgs.sddm-astronaut.override {
     #   themeConfig = {
     #     # Background = "${../../wallpapers/gyre-kneeling-virtuvian-wide.jpg}";
