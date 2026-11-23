@@ -9,10 +9,9 @@
   #   enable = lib.mkEnableOption "Steam Mod";
   # };
   environment.systemPackages = with pkgs; [
-      steam
-        steamtinkerlaunch
-        steam-tui
-    ];
+    steamtinkerlaunch
+    steam-tui
+  ];
 
   programs.steam = {
     enable = true;
