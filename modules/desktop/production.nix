@@ -6,4 +6,4 @@
     pkgsRocm.blender
   ];
 
-]
+}
