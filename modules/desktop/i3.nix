@@ -14,6 +14,7 @@
     picom
     discord
     mullvad-browser
+    Rocm.blender
   ];
 
   services.picom = {
