@@ -6,10 +6,11 @@
   ];
 
   services.ollama = {
+    enable = true;
     package = pkgs.ollama-rocm;
     host = "0.0.0.0";
-    enable = true;
     port = 11434;
+    openFirewall = true;
     loadModels = [ "ornith-1.5:9b" ];
   };
 }
