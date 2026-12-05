@@ -2,7 +2,7 @@
 
 {
 
-  services.xserver.windowManger.sway.enable = true;
+  services.xserver.windowManager.sway.enable = true;
 
   systemd.user.tmpfiles.rules = [
     "d %h/.config/sway 0755 - - - -"
