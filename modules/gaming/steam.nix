@@ -11,6 +11,7 @@
   environment.systemPackages = with pkgs; [
     steamtinkerlaunch
     steam-tui
+    gamescope
   ];
 
   programs.steam = {
