@@ -3,7 +3,7 @@
 {
   imports = [
     ./i3.nix
-    ./sway.nix
+    # ./sway.nix
     ./production.nix
   ];
 }
