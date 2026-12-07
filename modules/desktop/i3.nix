@@ -14,6 +14,7 @@
     picom
     discord
     mullvad-browser
+    flameshot
   ];
 
   services.picom = {
