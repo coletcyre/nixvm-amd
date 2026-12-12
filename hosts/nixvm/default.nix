@@ -8,6 +8,7 @@
     ../../modules/hardware/default.nix
     ../../modules/desktop/default.nix
     ../../modules/llms/ollama.nix
+    ../../modules/docker/dockerdefaults.nix
   ];
 
   # steam.enable = true;
