@@ -47,9 +47,8 @@
     };
     displayManager = {
       autoLogin = {
-        enable = true;
+        enable = false;
         user = "airah";
-  
       };
       lightdm = {
         enable = true;
