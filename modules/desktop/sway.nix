@@ -17,6 +17,7 @@
     mako
     alacritty
     grim
+    thunar
   ];
 
   services.gnome.gnome-keyring.enable = true;
