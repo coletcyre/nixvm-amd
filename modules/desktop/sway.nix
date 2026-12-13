@@ -14,6 +14,7 @@
   environment.systemPackages = with pkgs; [
     wl-clipboard
     mako
+    alacritty
   ];
 
   services.gnome.gnome-keyring.enable = true;
