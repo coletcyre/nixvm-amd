@@ -8,7 +8,7 @@
     ../../modules/hardware/default.nix
     ../../modules/desktop/default.nix
     ../../modules/llms/ollama.nix
-    ../../modules/llms/openweb-ui.nix
+    ../../modules/llms/open-webui.nix
     ../../modules/docker/dockerdefaults.nix
   ];
 
