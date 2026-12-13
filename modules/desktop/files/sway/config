@@ -15,7 +15,7 @@ set $menu wmenu-run
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in @datadir@/backgrounds/sway/)
-output * bg ../../wallpapers/warframe-eros-wings-qm.jpg fill
+output * bg /etc/nixos/modules/desktop/files/wallpapers/warframe-eros-wings-qm.jpg fill
 #
 # Example configuration:
 #
