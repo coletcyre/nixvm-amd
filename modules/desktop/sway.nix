@@ -20,14 +20,6 @@
 
   services.gnome.gnome-keyring.enable = true;
 
-  services.flameshot = {
-    enable = true;
-    settings = {
-      useGrimAdapter = true;
-      disableGrimWarning = true;
-    };
-  };
-
   programs.sway = {
     enable = true;
     wrapperFeatures.gtk = true;
