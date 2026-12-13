@@ -15,9 +15,16 @@
     wl-clipboard
     mako
     alacritty
+    grim
+    slurp
   ];
 
   services.gnome.gnome-keyring.enable = true;
+
+  programs.flameshot = {
+    enable = true;
+    useGrimAdapter = true;
+  };
 
   programs.sway = {
     enable = true;
