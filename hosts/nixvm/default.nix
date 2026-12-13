@@ -64,6 +64,7 @@
     wget
     curl
     git
+    ripgrep
     htop
     btop
     iotop
@@ -73,6 +74,7 @@
     magic-wormhole
     usbutils
     sqlite 
+    nvtopPackages.amd
   ];
 
   nix = {
