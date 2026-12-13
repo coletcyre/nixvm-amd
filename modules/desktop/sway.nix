@@ -2,6 +2,7 @@
 
 {
 
+  imports = [ ../wayland/flameshot.nix ];
   # services.xserver.windowManager.sway.enable = true;
 
   systemd.user.tmpfiles.rules = [
