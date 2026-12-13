@@ -3,7 +3,7 @@
 let
   flameshot = pkgs.flameshot.override { enableWlrSupport = true; };
 
-  iniFormat = pkgs.format.ini { };
+  iniFormat = pkgs.formats.ini { };
 
   flameshotIni = iniFormat.generate "flameshot.ini" {
     General = {
